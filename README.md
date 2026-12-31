@@ -39,7 +39,7 @@ class Ayaan:
 [![Live demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://aeroseat-app.vercel.app)
 [![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/SyedAyaanAliKhan/aeroseat-fullstack)
 
-### 🔨 BidRoom (deployed)
+### 🔨 BidRoom (Live)
 
 A full-stack, real-time multiplayer auction platform featuring WebSocket-powered bidding, timed auction rounds, JWT authentication and automatic winner assignment.
 
