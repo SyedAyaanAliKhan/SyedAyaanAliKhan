@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Syed%20Ayaan%20Ali%20Khan&fontSize=46&fontColor=ffffff&animation=fadeIn" width="100%" alt="Syed Ayaan Ali Khan" />
 
@@ -33,13 +33,18 @@ class Ayaan:
 ## 🚀 Projects
 
 ### ✈️ AeroSeat (live)
+
 3D flight seat booking with an interactive cabin, login and boarding pass.
 
 [![Live demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://aeroseat-app.vercel.app)
 [![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/SyedAyaanAliKhan/aeroseat-fullstack)
 
-### 🔨 BidRoom (in progress)
-A live auction room: two bidders, timed turns, highest bid wins.
+### 🔨 BidRoom (deployed)
+
+A full-stack, real-time multiplayer auction platform featuring WebSocket-powered bidding, timed auction rounds, JWT authentication and automatic winner assignment.
+
+[![Live demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://bid-room.vercel.app)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/SyedAyaanAliKhan/BidRoom)
 
 ## 📊 GitHub streak
 
