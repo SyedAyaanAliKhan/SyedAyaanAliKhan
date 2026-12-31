@@ -11,8 +11,8 @@
 ```python
 class Ayaan:
     loves = "backend more than frontend"
-    building = "BidRoom"
-    learning = ["AI/ML", "WebSockets"]
+    projects = ["BidRoom (deployed)", "AeroSeat (deployed)"]
+    learning = "AI/ML"
     goal = "Agentic AI Engineer"
 ```
 
